@@ -30,11 +30,14 @@
         text-align: center; line-height: 1.4; }
       :root[data-theme='dark'] .boot-title,
       :root[data-theme='dark'] .boot-hint { color: #ececec; }
+      /* Appears by itself after 8 seconds; no script has loaded yet. */
+      .boot-slow { visibility: hidden; animation: boot-show 0s linear 8s forwards; }
+      @keyframes boot-show { to { visibility: visible; } }
       @keyframes boot-turn { to { transform: rotate(360deg); } }
       @media (prefers-reduced-motion: reduce) { .boot-ring { animation-duration: 2.4s; } }
     </style>
-    <script type="module" crossorigin src="/assets/index-UVV4pGGi.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-3OoUEbNG.css">
+    <script type="module" crossorigin src="/assets/index-BMBh3BYL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BYz_YxtA.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <script>
@@ -60,6 +63,7 @@
         <div class="boot-ring" aria-hidden="true"></div>
         <div class="boot-title">Getting things ready&hellip;</div>
         <div class="boot-hint">The first launch takes a little longer while the app saves itself for offline use.</div>
+        <div class="boot-hint boot-slow">Still working. An older computer can take a little longer.</div>
       </div>
     </div>
   </body>
